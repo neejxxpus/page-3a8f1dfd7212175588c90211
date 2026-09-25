@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.abghe.cn/sitemap.xml
